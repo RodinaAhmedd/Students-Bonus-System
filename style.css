@@ -1,0 +1,40 @@
+body {
+    font-family: Arial, sans-serif;
+    background: #f4f4f4;
+    padding: 20px;
+  }
+
+  table {
+    width: 100%;
+    border-collapse: collapse;
+    background: #fff;
+  }
+
+  th, td {
+    border: 1px solid #ddd;
+    padding: 8px;
+    text-align: center;
+  }
+
+  th {
+    background: #333;
+    color: #fff;
+  }
+
+  /* Student Status Colors */
+  .fail {
+    background-color: #f8d7da; /* Red */
+  }
+
+  .success {
+    background-color: #d4edda; /* Green */
+  }
+
+  .excellent {
+    background-color: #fff3cd; /* Gold */
+  }
+
+  button {
+    padding: 5px 10px;
+    cursor: pointer;
+  }
